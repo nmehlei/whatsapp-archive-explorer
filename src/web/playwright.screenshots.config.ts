@@ -3,7 +3,7 @@ import os from "node:os";
 import path from "node:path";
 
 // README screenshots: the real executable against the scripted showcase archive (fictional people only).
-// Run: npm run screenshots   (writes docs/screenshots/*.png)
+// Run: npm run screenshots   (writes docs/screenshots/*.png and docs/brand/social-preview.png)
 const port = 18781;
 const archive = path.join(os.tmpdir(), "wae-showcase");
 const root = path.resolve(import.meta.dirname, "../..");
